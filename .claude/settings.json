@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json; d=json.load\\(open\\('/Users/vdemirev/Documents/new-project/data/state.json'\\)\\); print\\('valid JSON'\\); print\\('devices:', len\\(d['devices']\\)\\); print\\('areas:', sorted\\(set\\(x['area'] for x in d['devices']\\)\\)\\); import collections; print\\('types:', dict\\(collections.Counter\\(x['type'] for x in d['devices']\\)\\)\\)\")",
+      "Bash(uv --version)",
+      "Bash(uv run *)",
+      "Bash(ls /Users/vdemirev/Documents/new-project/.venv/bin/python)",
+      "Read(//opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/bin/**)",
+      "Bash(uv sync *)",
+      "Bash(git commit -m ' *)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "smart-home"
+  ]
+}

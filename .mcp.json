@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "smart-home": {
+      "command": "uv",
+      "args": ["run", "python", "main.py"]
+    }
+  }
+}
