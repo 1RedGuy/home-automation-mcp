@@ -1,0 +1,188 @@
+{
+  "devices": [
+    {
+      "id": "living_room_ceiling_light",
+      "name": "Living Room Ceiling Light",
+      "type": "light",
+      "area": "living_room",
+      "state": {
+        "on": true,
+        "brightness": 80,
+        "color_temp": "warm"
+      }
+    },
+    {
+      "id": "living_room_floor_lamp",
+      "name": "Living Room Floor Lamp",
+      "type": "light",
+      "area": "living_room",
+      "state": {
+        "on": false,
+        "brightness": 50,
+        "color_temp": "warm"
+      }
+    },
+    {
+      "id": "living_room_tv_plug",
+      "name": "TV Smart Plug",
+      "type": "smart_plug",
+      "area": "living_room",
+      "state": {
+        "on": true,
+        "power_draw_watts": 95.4
+      }
+    },
+    {
+      "id": "living_room_motion",
+      "name": "Living Room Motion Sensor",
+      "type": "motion_sensor",
+      "area": "living_room",
+      "state": {
+        "motion_detected": false,
+        "last_triggered": "2026-05-17T14:32:00"
+      }
+    },
+    {
+      "id": "bedroom_ceiling_light",
+      "name": "Bedroom Ceiling Light",
+      "type": "light",
+      "area": "bedroom",
+      "state": {
+        "on": false,
+        "brightness": 60,
+        "color_temp": "warm"
+      }
+    },
+    {
+      "id": "bedroom_bedside_lamp",
+      "name": "Bedside Lamp",
+      "type": "light",
+      "area": "bedroom",
+      "state": {
+        "on": true,
+        "brightness": 25,
+        "color_temp": "warm"
+      }
+    },
+    {
+      "id": "bedroom_thermostat",
+      "name": "Bedroom Thermostat",
+      "type": "thermostat",
+      "area": "bedroom",
+      "state": {
+        "temperature": 21.4,
+        "target_temp": 22.0,
+        "mode": "heat",
+        "humidity": 48.0
+      }
+    },
+    {
+      "id": "bedroom_motion",
+      "name": "Bedroom Motion Sensor",
+      "type": "motion_sensor",
+      "area": "bedroom",
+      "state": {
+        "motion_detected": true,
+        "last_triggered": "2026-05-17T21:05:00"
+      }
+    },
+    {
+      "id": "kitchen_ceiling_light",
+      "name": "Kitchen Ceiling Light",
+      "type": "light",
+      "area": "kitchen",
+      "state": {
+        "on": true,
+        "brightness": 100,
+        "color_temp": "cool"
+      }
+    },
+    {
+      "id": "kitchen_coffee_maker_plug",
+      "name": "Coffee Maker Plug",
+      "type": "smart_plug",
+      "area": "kitchen",
+      "state": {
+        "on": false,
+        "power_draw_watts": 0.0
+      }
+    },
+    {
+      "id": "kitchen_motion",
+      "name": "Kitchen Motion Sensor",
+      "type": "motion_sensor",
+      "area": "kitchen",
+      "state": {
+        "motion_detected": false,
+        "last_triggered": "2026-05-17T19:48:00"
+      }
+    },
+    {
+      "id": "bathroom_light",
+      "name": "Bathroom Light",
+      "type": "light",
+      "area": "bathroom",
+      "state": {
+        "on": false,
+        "brightness": 100,
+        "color_temp": "cool"
+      }
+    },
+    {
+      "id": "bathroom_towel_rail_plug",
+      "name": "Heated Towel Rail",
+      "type": "smart_plug",
+      "area": "bathroom",
+      "state": {
+        "on": true,
+        "power_draw_watts": 60.0
+      }
+    },
+    {
+      "id": "office_desk_lamp",
+      "name": "Desk Lamp",
+      "type": "light",
+      "area": "office",
+      "state": {
+        "on": true,
+        "brightness": 90,
+        "color_temp": "cool"
+      }
+    },
+    {
+      "id": "office_ceiling_light",
+      "name": "Office Ceiling Light",
+      "type": "light",
+      "area": "office",
+      "state": {
+        "on": false,
+        "brightness": 70,
+        "color_temp": "cool"
+      }
+    },
+    {
+      "id": "office_pc_plug",
+      "name": "PC Smart Plug",
+      "type": "smart_plug",
+      "area": "office",
+      "state": {
+        "on": true,
+        "power_draw_watts": 185.0
+      }
+    },
+    {
+      "id": "office_thermostat",
+      "name": "Office Thermostat",
+      "type": "thermostat",
+      "area": "office",
+      "state": {
+        "temperature": 23.1,
+        "target_temp": 23.0,
+        "mode": "cool",
+        "humidity": 42.0
+      }
+    }
+  ],
+  "history": [],
+  "automations": []
+}
