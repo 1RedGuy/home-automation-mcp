@@ -1,0 +1,15 @@
+[project]
+name = "smart-home-mcp"
+version = "0.1.0"
+description = "MCP server exposing a simulated smart home as Claude-callable tools"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.27.1",
+    "pydantic>=2.13.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
